@@ -13,6 +13,7 @@ Senior Full-Stack Software Engineer working across distributed backends, modern 
   - [`02-wallet-optimistic-locking`](https://github.com/davood-feridoni/fullstack-production-blueprints/tree/main/02-wallet-optimistic-locking) — Debit-First + `@Version` optimistic locking + append-only reversal ledger (runnable concurrency test + Kotlin/Spring reference)
   - [`03-vite-pwa-graph-precache`](https://github.com/davood-feridoni/fullstack-production-blueprints/tree/main/03-vite-pwa-graph-precache) — Recursive dependency-graph Vite precaching, `CacheFirst` hashed chunks & zero-downtime Nginx rollout config
   - [`04-postgres-fencing-leases`](https://github.com/davood-feridoni/fullstack-production-blueprints/tree/main/04-postgres-fencing-leases) — Multi-replica PostgreSQL leases (`NOW()`, `SKIP LOCKED`, fencing tokens) & zombie-worker simulation tests
+  - [`05-ts7-in-memory-agent-gate`](https://github.com/davood-feridoni/fullstack-production-blueprints/tree/main/05-ts7-in-memory-agent-gate) — TypeScript 7.1 in-memory snapshot type-check gate (`createFileSystemLayer`) with escape-hatch blocking & local benchmark
 
 #### Connect
 
